@@ -4,4 +4,4 @@ Capitulo 3: Repositorios remotos
 
 Texto para poder hacer los cambios
 
-Capítulo 5: Desarrollo de aplicaciones web con JavaScript
+Capítulo 5: Desarrollo de aplicaciones web con JavaScript y Typescript
