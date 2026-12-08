@@ -6,3 +6,5 @@ Texto para poder hacer los cambios
 
 Capítulo 5: Desarrollo de aplicaciones web con JavaScript y Typescript
 Capítulo 5: Desarrollo de aplicaciones web con JavaScript y React
+
+Hola este va a ser tu conflicto el dia de hoy!
